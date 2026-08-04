@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recovery Path | Quit Compulsive Sexual Behavior</title>
+    <meta
+      name="description"
+      content="A calm, supportive website for people taking steps to break compulsive sexual behavior and rebuild healthy habits."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="top-nav">
+        <a href="#home" class="brand">Recovery Path</a>
+        <div class="nav-links">
+          <a href="#steps">Steps</a>
+          <a href="#tools">Tools</a>
+          <a href="#plan">Plan</a>
+        </div>
+      </nav>
+
+      <div class="hero-content" id="home">
+        <div>
+          <p class="eyebrow">You are not alone</p>
+          <h1>Choose a healthier path today.</h1>
+          <p class="hero-text">
+            Recovery is possible. This space is designed to help you take the next step,
+            build structure, and feel supported while you work toward change.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#plan">Start your plan</a>
+            <a class="btn btn-secondary" href="#tools">See recovery tools</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Today’s focus</h2>
+          <p>One hour without acting on urges is a victory.</p>
+          <ul>
+            <li>Remove triggers from your environment</li>
+            <li>Text a friend or sponsor</li>
+            <li>Take one slow breath and choose the next right action</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="steps" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">A simple way to begin</p>
+          <h2>Small steps can change everything</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>1. Pause</h3>
+            <p>When the urge hits, stop and name it: “I’m feeling triggered.”</p>
+          </article>
+          <article class="card">
+            <h3>2. Reach out</h3>
+            <p>Contact a trusted friend, counselor, therapist, or support group.</p>
+          </article>
+          <article class="card">
+            <h3>3. Replace</h3>
+            <p>Choose a healthy action: walk, journal, pray, workout, or call someone.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tools" class="section alt-bg">
+        <div class="section-heading">
+          <p class="eyebrow">Support tools</p>
+          <h2>Use what helps you stay grounded</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Accountability</h3>
+            <p>Keep a trusted person in the loop. Recovery gets stronger with support.</p>
+          </article>
+          <article class="card">
+            <h3>Environment reset</h3>
+            <p>Block websites, remove apps, and make the space around you safer.</p>
+          </article>
+          <article class="card">
+            <h3>Daily reflection</h3>
+            <p>Write down what triggered you, what helped, and what you’ll do tomorrow.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Pictures that inspire</p>
+          <h2>Small reminders of calm and strength</h2>
+        </div>
+        <div class="image-grid">
+          <article class="card image-card">
+            <img src="assets/hope.svg" alt="Illustration of hope and sunrise" />
+            <h3>Hope</h3>
+            <p>Every new day can be a fresh start.</p>
+          </article>
+          <article class="card image-card">
+            <img src="assets/strength.svg" alt="Illustration of strength and protection" />
+            <h3>Strength</h3>
+            <p>Protection and resilience can grow one step at a time.</p>
+          </article>
+          <article class="card image-card">
+            <img src="assets/peace.svg" alt="Illustration of peace and rest" />
+            <h3>Peace</h3>
+            <p>Quiet moments help your mind settle.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="games" class="section alt-bg">
+        <div class="section-heading">
+          <p class="eyebrow">Mini games</p>
+          <h2>Turn one healthy choice into a win</h2>
+        </div>
+        <div class="plan-layout">
+          <div class="plan-card">
+            <h3>Healthy choice challenge</h3>
+            <p>Pick one action that helps you feel steady.</p>
+            <div class="choice-buttons" role="group" aria-label="Healthy choice challenge">
+              <button class="choice-btn" data-choice="walk">Take a walk</button>
+              <button class="choice-btn" data-choice="journal">Write in a journal</button>
+              <button class="choice-btn" data-choice="call">Call a supportive person</button>
+            </div>
+            <p id="game-result" class="check-in-message" aria-live="polite"></p>
+          </div>
+
+          <div class="plan-card">
+            <h3>Breathing game</h3>
+            <p>Complete four calm breaths and let the bar fill.</p>
+            <div class="progress-bar" aria-hidden="true">
+              <div id="breath-progress" class="progress-fill"></div>
+            </div>
+            <button id="breathe-btn" class="btn btn-primary">Take one breath</button>
+            <p id="breathe-message" class="check-in-message" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="plan" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Recovery plan</p>
+          <h2>Create a plan you can actually follow</h2>
+        </div>
+        <div class="plan-layout">
+          <div class="plan-card">
+            <h3>Today’s checklist</h3>
+            <ul class="check-list">
+              <li>Drink water and eat something balanced</li>
+              <li>Put your phone in another room for 30 minutes</li>
+              <li>Write one sentence about how you’re feeling</li>
+              <li>Say “I can do one hard thing right now”</li>
+            </ul>
+          </div>
+          <div class="plan-card">
+            <h3>Daily check-in</h3>
+            <p class="check-in-text">Track one small win today.</p>
+            <button id="check-in-btn" class="btn btn-primary">Log a safe choice</button>
+            <p id="check-in-message" class="check-in-message" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Recovery is a process. You do not have to do it perfectly to make progress.</p>
+      <p>
+        If you feel unsafe or at immediate risk, contact emergency services or go to the nearest emergency room.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

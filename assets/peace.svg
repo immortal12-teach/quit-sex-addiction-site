@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A peaceful garden illustration">
+  <rect width="400" height="300" rx="28" fill="#f7fbff"/>
+  <circle cx="292" cy="92" r="44" fill="#ffe8b3"/>
+  <path d="M70 214c20-48 52-83 104-100 16-5 34-8 48-8 45 0 78 22 95 71" fill="none" stroke="#7dbd8a" stroke-width="16" stroke-linecap="round"/>
+  <path d="M90 222c20-30 54-52 102-58" fill="none" stroke="#4c2fba" stroke-width="14" stroke-linecap="round"/>
+  <path d="M130 173c18 14 28 29 34 52" fill="none" stroke="#4c2fba" stroke-width="14" stroke-linecap="round"/>
+  <path d="M204 172c18 18 28 36 27 60" fill="none" stroke="#4c2fba" stroke-width="14" stroke-linecap="round"/>
+  <path d="M166 222c8-15 16-25 29-32" fill="none" stroke="#4c2fba" stroke-width="14" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A calm sunrise illustration">
+  <rect width="400" height="300" rx="28" fill="#f8f4ff"/>
+  <rect y="180" width="400" height="120" fill="#d7f0e0"/>
+  <circle cx="320" cy="95" r="42" fill="#ffd67a"/>
+  <path d="M34 191c40-42 84-64 129-64 40 0 83 17 118 51" fill="none" stroke="#6b5bd6" stroke-width="16" stroke-linecap="round"/>
+  <path d="M130 190c20-45 48-63 92-63 17 0 31 4 45 11" fill="none" stroke="#4c2fba" stroke-width="16" stroke-linecap="round"/>
+  <path d="M185 102c16 15 25 29 25 45" fill="none" stroke="#3b7d5c" stroke-width="12" stroke-linecap="round"/>
+  <path d="M215 99c20 16 30 31 30 46" fill="none" stroke="#3b7d5c" stroke-width="12" stroke-linecap="round"/>
+  <path d="M148 133c16 14 26 24 30 40" fill="none" stroke="#3b7d5c" stroke-width="12" stroke-linecap="round"/>
+  <path d="M101 188c24-8 44-9 64-4" fill="none" stroke="#4f8a6b" stroke-width="12" stroke-linecap="round"/>
+</svg>

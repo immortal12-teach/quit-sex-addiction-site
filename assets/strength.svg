@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A strong shield illustration">
+  <rect width="400" height="300" rx="28" fill="#f3ecff"/>
+  <rect x="86" y="48" width="228" height="204" rx="28" fill="#ffffff" stroke="#6c4ce6" stroke-width="12"/>
+  <path d="M200 78l52 26v56c0 44-24 81-52 102-28-21-52-58-52-102v-56l52-26z" fill="#6c4ce6"/>
+  <path d="M200 102l28 14v44c0 26-12 48-28 63-16-15-28-37-28-63v-44l28-14z" fill="#a88dff"/>
+  <path d="M175 142h50" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M168 166h63" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+</svg>
