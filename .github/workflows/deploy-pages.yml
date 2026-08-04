@@ -29,7 +29,6 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           enablement: true
-          custom_domain: luckyyadav.com
 
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
