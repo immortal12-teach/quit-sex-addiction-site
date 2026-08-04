@@ -229,6 +229,10 @@ h1 {
   transition: width 0.2s ease;
 }
 
+.plan-card {
+  padding: 1.4rem;
+}
+
 .check-list {
   padding-left: 1.1rem;
 }
